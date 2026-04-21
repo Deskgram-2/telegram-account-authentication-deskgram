@@ -1,0 +1,12 @@
+{
+  "method": "phone",
+  "targets": [
+    "+10000000021",
+    "+10000000022"
+  ],
+  "settings": {
+    "use_qr": false,
+    "proxy_profile": "default-pool",
+    "device_profile": "android_generic"
+  }
+}
